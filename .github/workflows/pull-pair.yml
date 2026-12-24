@@ -5,11 +5,11 @@ permissions:
   contents: write
 jobs:
   pull:
-    uses: High-Risk-Org-Space/.github/.github/workflows/pull-public-pair.yml@d695ad4fff156f7fe7f989e7282bb256a83c0543
+    uses: High-Risk-Org-Space/.github/.github/workflows/pull-public-pair.yml@dev
     with:
       private_repo: oxwhcul/pair-sync-test
       source_branch: dev
       target_branch: main
-      workflow_ref: d695ad4fff156f7fe7f989e7282bb256a83c0543
+      workflow_ref: dev
     secrets:
       read_token: ${{ secrets.GITHUB_TOKEN }}
